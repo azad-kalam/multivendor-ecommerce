@@ -1,0 +1,134 @@
+/* thumbnail image slider start here */
+.thumbnail-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+#product-thumbnails {
+    position: relative;
+    width: 100%;
+}
+
+#product-thumbnails .slide-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#product-thumbnails .slide-item .thumb-img {
+    width: 100%;
+    height: 154px;
+    object-fit: cover;
+    border: 1px solid black;
+    border-radius: 2px;
+    margin: 3px 0;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+#product-thumbnails .slide-item .thumb-img:hover {
+    border-color: red;
+    transform: scale(1);
+}
+
+#product-thumbnails .slick-prev,
+#product-thumbnails .slick-next {
+    position: absolute !important;
+
+    left: 50% !important;
+    right: auto !important;
+    width: 23px;
+    height: 23px;
+    padding: 0;
+    margin: 0;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(-50%) !important;
+    border: none;
+    border-radius: 50%;
+    background: #333;
+    color: #fff;
+    z-index: 20;
+    cursor: pointer;
+    opacity: 1;
+}
+
+#product-thumbnails .slick-prev {
+    top: -25px !important;
+    bottom: auto !important;
+}
+
+#product-thumbnails .slick-next {
+    top: auto !important;
+    bottom: -25px !important;
+}
+
+#product-thumbnails .slick-prev::before,
+#product-thumbnails .slick-next::before {
+    display: none !important;
+    content: none !important;
+}
+
+#product-thumbnails .slick-prev i,
+#product-thumbnails .slick-next i {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    line-height: 1;
+    color: #fff;
+}
+
+#product-thumbnails .slick-prev:hover,
+#product-thumbnails .slick-next:hover {
+    background: red;
+    color: #fff;
+}
+
+#product-thumbnails .slick-prev:hover i,
+#product-thumbnails .slick-next:hover i {
+    color: #fff;
+}
+
+#product-thumbnails .slick-prev.slick-disabled,
+#product-thumbnails .slick-next.slick-disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+/* thumbnail image slider end here */
+
+/* Main image slider start here */
+#product-main-img .product-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+#product-main-img .product-preview .main-img {
+    width: 450px;
+    height: 450px;
+    padding: 5px;
+    object-fit: contain;
+}
+
+.main-slider .slick-prev,
+.main-slider .slick-next {
+    width: 25px;
+    height: 25px;
+    color: white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+/* Main image slider end here*/
